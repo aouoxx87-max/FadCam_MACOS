@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>org.fadcam.lab.receiver</string>
+<key>CFBundleExecutable</key><string>FadCastLabReceiver</string>
+<key>CFBundleName</key><string>FadCast Lab Receiver</string><key>CFBundleDisplayName</key><string>FadCast Lab Receiver</string>
+<key>CFBundlePackageType</key><string>APPL</string><key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>1.0</string><key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string><key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Publish this receiver only when you enable nearby discovery.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Authenticate and receive from the phone selected on the local Wi-Fi link.</string>
+</dict></plist>
